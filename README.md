@@ -2,7 +2,7 @@
 
 ![](/.gallery/title.png)
 
-A client-side Fabric mod for Minecraft Java **26.2** (previously `1.21.11`, see [Releases](https://github.com/amirgame197/OFFHand-KeyBind/releases)). It separates off-hand item use from Minecraft's normal Use key.
+A client-side Fabric mod for Minecraft Java **26.2, 26.3, 26.4** (and `1.21.11`, see [Releases](https://github.com/amirgame197/OFFHand-KeyBind/releases)). It separates off-hand item use from Minecraft's normal Use key.
 
 A pretty good example on how this mod is effective is that when you hold a bow without any arrows in vanilla minecraft, after holding the Minecraft's **Use** action (normally right click), Vanilla tries the main hand first and then falls back to the off hand if the main hand does not handle the action.
 

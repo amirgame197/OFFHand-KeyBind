@@ -28,9 +28,9 @@ If you rebind Off-hand Use to another occupied control, Off-hand Use gets the pr
 
 ## Requirements
 
-- Minecraft Java Edition `26.2`
+- Minecraft Java Edition `26.2` or newer
 - Fabric Loader `0.19.3` or newer
-- Fabric API `0.154.2+26.2` or a newer compatible `26.2` release
+- Fabric API `0.154.2+26.2` or a newer compatible `26.2` (or newer) release
 - Java `25` or newer
 
 > [!TIP]
@@ -42,7 +42,7 @@ This is a client-only mod. It uses Minecraft's normal interaction packets, so th
 
 Release version `26.2` and later target Minecraft `26.2` only.
 
-Minecraft `26.1` introduced unobfuscated Mojang names and removed Fabric's supported Yarn mapping path, so the `1.21.11` JAR cannot run on `26.2` and the latest `26.2` JAR cannot run on `1.21.11`.
+Minecraft `26.1` introduced unobfuscated Mojang names and removed Fabric's supported Yarn mapping path, so the `1.21.11` JAR cannot run on `26.2` and the latest `26.2` JAR cannot run on `1.21.11`. But `26.3` can run on `26.4`, you just need to change the build api versions accordingly.
 
 ## Underlying approach
 
